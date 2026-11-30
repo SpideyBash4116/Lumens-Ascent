@@ -1,0 +1,678 @@
+{
+  "Title": "My Custom Level",
+  "Author": "Player",
+  "SpawnX": 24,
+  "SpawnY": 144,
+  "Elements": [
+    {
+      "Type": 0,
+      "X": -20,
+      "Y": 160,
+      "Width": 360,
+      "Height": 30,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 0,
+      "X": 48,
+      "Y": 144,
+      "Width": 32,
+      "Height": 16,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 0,
+      "X": 96,
+      "Y": 112,
+      "Width": 32,
+      "Height": 16,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 0,
+      "X": 136,
+      "Y": 96,
+      "Width": 32,
+      "Height": 16,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 0,
+      "X": 184,
+      "Y": 64,
+      "Width": 32,
+      "Height": 16,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 0,
+      "X": 232,
+      "Y": 40,
+      "Width": 32,
+      "Height": 16,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 1,
+      "X": 64,
+      "Y": 80,
+      "Width": 32,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 1,
+      "X": 120,
+      "Y": 56,
+      "Width": 32,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 1,
+      "X": 232,
+      "Y": 96,
+      "Width": 32,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 0,
+      "X": 176,
+      "Y": 128,
+      "Width": 32,
+      "Height": 16,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 0,
+      "X": 248,
+      "Y": 128,
+      "Width": 32,
+      "Height": 16,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 6,
+      "X": 240,
+      "Y": 24,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 5,
+      "X": 216,
+      "Y": 48,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 5,
+      "X": 208,
+      "Y": 40,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 5,
+      "X": 200,
+      "Y": 40,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 5,
+      "X": 184,
+      "Y": 40,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 5,
+      "X": 176,
+      "Y": 40,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 5,
+      "X": 168,
+      "Y": 48,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 5,
+      "X": 168,
+      "Y": 56,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 5,
+      "X": 160,
+      "Y": 64,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 5,
+      "X": 144,
+      "Y": 72,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 2,
+      "X": 192,
+      "Y": 48,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 104,
+      "Y": 96,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 56,
+      "Y": 128,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 72,
+      "Y": 64,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 144,
+      "Y": 80,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 184,
+      "Y": 112,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 240,
+      "Y": 80,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 256,
+      "Y": 112,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 192,
+      "Y": 32,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 128,
+      "Y": 40,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 216,
+      "Y": 24,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 224,
+      "Y": 24,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 224,
+      "Y": 24,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 240,
+      "Y": 24,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 240,
+      "Y": 32,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 224,
+      "Y": 32,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 224,
+      "Y": 32,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 232,
+      "Y": 24,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 232,
+      "Y": 32,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 232,
+      "Y": 32,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 216,
+      "Y": 32,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 248,
+      "Y": 32,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 248,
+      "Y": 40,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 240,
+      "Y": 40,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 224,
+      "Y": 40,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 216,
+      "Y": 40,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 224,
+      "Y": 40,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 224,
+      "Y": 48,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 232,
+      "Y": 48,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 232,
+      "Y": 40,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 232,
+      "Y": 48,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 248,
+      "Y": 40,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 256,
+      "Y": 40,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 248,
+      "Y": 32,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 256,
+      "Y": 16,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 264,
+      "Y": 40,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 248,
+      "Y": 40,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 248,
+      "Y": 32,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 256,
+      "Y": 24,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 240,
+      "Y": 24,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 256,
+      "Y": 32,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 240,
+      "Y": 16,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 240,
+      "Y": 16,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 232,
+      "Y": 16,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 256,
+      "Y": 16,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    },
+    {
+      "Type": 4,
+      "X": 248,
+      "Y": 16,
+      "Width": 16,
+      "Height": 8,
+      "EndX": 0,
+      "EndY": 0,
+      "Speed": 40
+    }
+  ]
+}

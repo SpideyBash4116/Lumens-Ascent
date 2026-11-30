@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Spide\\source\\repos\\PixelGETestGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{225880F3-06B1-4DC9-AE96-EF3A5952461D}|PixelGETestGame\\PixelGETestGame.csproj|c:\\users\\spide\\source\\repos\\pixelgetestgame\\pixelgetestgame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225880F3-06B1-4DC9-AE96-EF3A5952461D}|PixelGETestGame\\PixelGETestGame.csproj|solutionrelative:pixelgetestgame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225880F3-06B1-4DC9-AE96-EF3A5952461D}|PixelGETestGame\\PixelGETestGame.csproj|c:\\users\\spide\\source\\repos\\pixelgetestgame\\pixelgetestgame\\pixelgetestgame.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{225880F3-06B1-4DC9-AE96-EF3A5952461D}|PixelGETestGame\\PixelGETestGame.csproj|solutionrelative:pixelgetestgame\\pixelgetestgame.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Spide\\source\\repos\\PixelGETestGame\\PixelGETestGame\\Program.cs",
+              "RelativeDocumentMoniker": "PixelGETestGame\\Program.cs",
+              "ToolTip": "C:\\Users\\Spide\\source\\repos\\PixelGETestGame\\PixelGETestGame\\Program.cs",
+              "RelativeToolTip": "PixelGETestGame\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T13:20:54.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PixelGETestGame",
+              "DocumentMoniker": "C:\\Users\\Spide\\source\\repos\\PixelGETestGame\\PixelGETestGame\\PixelGETestGame.csproj",
+              "RelativeDocumentMoniker": "PixelGETestGame\\PixelGETestGame.csproj",
+              "ToolTip": "C:\\Users\\Spide\\source\\repos\\PixelGETestGame\\PixelGETestGame\\PixelGETestGame.csproj",
+              "RelativeToolTip": "PixelGETestGame\\PixelGETestGame.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-22T13:20:32.778Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

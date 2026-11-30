@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "UibUwQULfRh3SfJGx6JaH+MriRHSEFGvONVk5eU3am3GSpll6jP6QEFZuacQyptcRTKFuh+/DhJlOkRF4gg6xg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Spide\\source\\repos\\PixelGETestGame\\PixelGETestGame\\PixelGETestGame.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Spide\\.nuget\\packages\\raylib-cs\\6.1.1\\raylib-cs.6.1.1.nupkg.sha512",
+    "C:\\Users\\Spide\\.nuget\\packages\\system.numerics.vectors\\4.5.0\\system.numerics.vectors.4.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}
